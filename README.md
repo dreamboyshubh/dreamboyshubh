@@ -1,10 +1,10 @@
 <!-- readme-studio:start -->
 
-![Identity](./readme-studio/intro.svg)
+![Identity](./readme-studio/intro-f5b0155f673b7ea35d3d.svg)
 
-![About](./readme-studio/about.svg)
+![About](./readme-studio/about-3c0a9b1dfa33177071b8.svg)
 
-![Showcase](./readme-studio/work.svg)
+![Showcase](./readme-studio/work-5591e60459187a3c5018.svg)
 
 <!-- readme-studio:end -->
 
