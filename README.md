@@ -1,6 +1,6 @@
 <!-- readme-studio:start -->
 
-![Identity](./readme-studio/intro-e534b2e2cd159e6d2593.svg)
+![Identity](./readme-studio/intro-eb3e8100d52890ebdc84.svg)
 
 ![About](./readme-studio/about-3c0a9b1dfa33177071b8.svg)
 
