@@ -1,6 +1,6 @@
 <!-- readme-studio:start -->
 
-![Profile](./readme-studio/profile-9d0d653d50b8179d29a2.svg)
+![Profile](./readme-studio/profile-e0a083bec9512da8654d.svg)
 
 <!-- readme-studio:end -->
 
