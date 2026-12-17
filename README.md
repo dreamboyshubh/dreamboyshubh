@@ -1,10 +1,6 @@
 <!-- readme-studio:start -->
 
-![Identity](./readme-studio/identity.svg?v=b875d5e47c3ea1aa7a95)
-
-![About](./readme-studio/about.svg?v=5b743e28140571dc8804)
-
-![Showcase](./readme-studio/showcase.svg?v=587577e91fa7b11dcd51)
+![Profile](./readme-studio/profile.svg?v=a48a913426981f4a562e)
 
 <!-- readme-studio:end -->
 
